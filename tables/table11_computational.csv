@@ -1,0 +1,2 @@
+total_params,trainable_params,model_size_mb,macs,inference_time_ms,fps,device
+65099190,65099190,260.39676,13651366808,27.044236660003662,36.97645500488179,cuda

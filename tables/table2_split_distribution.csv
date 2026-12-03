@@ -1,0 +1,4 @@
+split,glioma,meningioma,no_tumor,pituitary
+test,45,46,57,45
+train,209,212,267,210
+val,45,46,57,45

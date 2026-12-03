@@ -1,0 +1,29 @@
+{
+  "method": "shap.GradientExplainer (shap 0.54.1)",
+  "n_explained": 60,
+  "n_background": 16,
+  "nsamples": 50,
+  "deletion": [
+    {
+      "fraction_removed": 0.05,
+      "drop_attribution_mean": 0.2699297368526459,
+      "drop_random_mean": 0.0374564565718174,
+      "wilcoxon_p_greater": 0.0008779633096131456,
+      "n": 60
+    },
+    {
+      "fraction_removed": 0.1,
+      "drop_attribution_mean": 0.311307430267334,
+      "drop_random_mean": 0.05639654025435448,
+      "wilcoxon_p_greater": 6.133374064595686e-06,
+      "n": 60
+    },
+    {
+      "fraction_removed": 0.2,
+      "drop_attribution_mean": 0.41747382283210754,
+      "drop_random_mean": 0.059863973408937454,
+      "wilcoxon_p_greater": 6.016540945254328e-08,
+      "n": 60
+    }
+  ]
+}

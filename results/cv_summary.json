@@ -1,0 +1,140 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "n_test": 311,
+      "secmed_acc": 0.9581993569131833,
+      "secmed_f1": 0.9550018091975249,
+      "secmed_tamper_f1": 0.9693877551020408,
+      "secmed_loc_iou": 0.8858062163186763,
+      "convnext_acc": 0.8585209003215434,
+      "convnext_f1": 0.8484478748745454,
+      "resnet50_acc": 0.9163987138263665,
+      "resnet50_f1": 0.9108099039737151
+    },
+    {
+      "fold": 1,
+      "n_test": 323,
+      "secmed_acc": 0.9040247678018576,
+      "secmed_f1": 0.9069937471556128,
+      "secmed_tamper_f1": 0.9953488372093023,
+      "secmed_loc_iou": 0.9117623496385618,
+      "convnext_acc": 0.8947368421052632,
+      "convnext_f1": 0.8965457601833638,
+      "resnet50_acc": 0.8823529411764706,
+      "resnet50_f1": 0.885051330845509
+    },
+    {
+      "fold": 2,
+      "n_test": 328,
+      "secmed_acc": 0.9634146341463414,
+      "secmed_f1": 0.9607562737204578,
+      "secmed_tamper_f1": 1.0,
+      "secmed_loc_iou": 0.8844937499321235,
+      "convnext_acc": 0.9512195121951219,
+      "convnext_f1": 0.9487451166719459,
+      "resnet50_acc": 0.899390243902439,
+      "resnet50_f1": 0.8945219960795795
+    },
+    {
+      "fold": 3,
+      "n_test": 331,
+      "secmed_acc": 0.9577039274924471,
+      "secmed_f1": 0.9558675250826587,
+      "secmed_tamper_f1": 0.9908256880733946,
+      "secmed_loc_iou": 0.8846857388303426,
+      "convnext_acc": 0.9214501510574018,
+      "convnext_f1": 0.9205487107139366,
+      "resnet50_acc": 0.9425981873111783,
+      "resnet50_f1": 0.9409835616646762
+    },
+    {
+      "fold": 4,
+      "n_test": 343,
+      "secmed_acc": 0.956268221574344,
+      "secmed_f1": 0.9534355568756172,
+      "secmed_tamper_f1": 0.9833333333333333,
+      "secmed_loc_iou": 0.8938049043384533,
+      "convnext_acc": 0.9504373177842566,
+      "convnext_f1": 0.9486870513635417,
+      "resnet50_acc": 0.9387755102040817,
+      "resnet50_f1": 0.9352623848754675
+    }
+  ],
+  "summary": [
+    {
+      "metric": "secmed_acc",
+      "mean": 0.9479221815856347,
+      "sd": 0.024687842617580228
+    },
+    {
+      "metric": "secmed_f1",
+      "mean": 0.9464109824063742,
+      "sd": 0.022204047877119586
+    },
+    {
+      "metric": "secmed_tamper_f1",
+      "mean": 0.9877791227436143,
+      "sd": 0.011978516451593613
+    },
+    {
+      "metric": "secmed_loc_iou",
+      "mean": 0.8921105918116314,
+      "sd": 0.011639932914263497
+    },
+    {
+      "metric": "convnext_acc",
+      "mean": 0.9152729446927174,
+      "sd": 0.03939978673288706
+    },
+    {
+      "metric": "convnext_f1",
+      "mean": 0.9125949027614668,
+      "sd": 0.04196772683160888
+    },
+    {
+      "metric": "resnet50_acc",
+      "mean": 0.9159031192841072,
+      "sd": 0.02566275531651387
+    },
+    {
+      "metric": "resnet50_f1",
+      "mean": 0.9133258354877893,
+      "sd": 0.024523070346886052
+    }
+  ],
+  "tests": [
+    {
+      "comparison": "SecureMed-XAI vs convnext",
+      "metric": "acc",
+      "mean_diff": 0.03264923689291732,
+      "paired_t_p": 0.13703984673927722,
+      "wilcoxon_p": 0.0625,
+      "n_folds": 5
+    },
+    {
+      "comparison": "SecureMed-XAI vs convnext",
+      "metric": "f1",
+      "mean_diff": 0.03381607964490756,
+      "paired_t_p": 0.1484169827766177,
+      "wilcoxon_p": 0.0625,
+      "n_folds": 5
+    },
+    {
+      "comparison": "SecureMed-XAI vs resnet50",
+      "metric": "acc",
+      "mean_diff": 0.03201906230152747,
+      "paired_t_p": 0.026089344687731046,
+      "wilcoxon_p": 0.0625,
+      "n_folds": 5
+    },
+    {
+      "comparison": "SecureMed-XAI vs resnet50",
+      "metric": "f1",
+      "mean_diff": 0.033085146918584794,
+      "paired_t_p": 0.02741765463761242,
+      "wilcoxon_p": 0.0625,
+      "n_folds": 5
+    }
+  ]
+}

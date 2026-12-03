@@ -1,0 +1,2 @@
+encryption_time_ms,decryption_time_ms,hash_time_ms,encrypted_size_bytes,integrity_verified,ciphertext_tamper_detected
+46.090126037597656,0.2961158752441406,0.1804828643798828,21737,True,True

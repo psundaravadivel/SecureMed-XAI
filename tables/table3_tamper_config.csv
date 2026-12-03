@@ -1,0 +1,4 @@
+split,authentic,copy_move,inpaint_removal,patch_shuffle,seamless_blend
+test,193,24,24,24,24
+train,898,113,112,112,112
+val,193,24,24,24,24

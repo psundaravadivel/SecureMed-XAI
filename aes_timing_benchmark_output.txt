@@ -1,0 +1,49 @@
+=== run 1
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 1.849 ms, decrypt 0.274 ms
+steady-state encrypt: median 0.0643 ms (IQR 0.0633-0.0658), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.0793 ms (IQR 0.0781-0.0811), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0148 ms (IQR 0.0148-0.0149), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 2
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 1.781 ms, decrypt 0.266 ms
+steady-state encrypt: median 0.0649 ms (IQR 0.0639-0.0664), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.0807 ms (IQR 0.0795-0.0823), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0151 ms (IQR 0.0151-0.0152), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 3
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 2.895 ms, decrypt 0.467 ms
+steady-state encrypt: median 0.1114 ms (IQR 0.1098-0.1143), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.1379 ms (IQR 0.1354-0.1513), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0160 ms (IQR 0.0160-0.0161), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 4
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 1.786 ms, decrypt 0.284 ms
+steady-state encrypt: median 0.0694 ms (IQR 0.0685-0.0708), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.0852 ms (IQR 0.0843-0.0865), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0148 ms (IQR 0.0147-0.0148), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 5
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 2.928 ms, decrypt 0.496 ms
+steady-state encrypt: median 0.1195 ms (IQR 0.1172-0.1255), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.1484 ms (IQR 0.1440-0.2437), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0237 ms (IQR 0.0227-0.0244), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 6
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 1.813 ms, decrypt 0.299 ms
+steady-state encrypt: median 0.0697 ms (IQR 0.0688-0.0710), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.0853 ms (IQR 0.0844-0.0865), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0148 ms (IQR 0.0147-0.0148), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+=== run 7
+image Te-glTr_0008.jpg 21709 bytes
+cold first call: encrypt 1.711 ms, decrypt 0.280 ms
+steady-state encrypt: median 0.0697 ms (IQR 0.0687-0.0714), 5000 reps after 200 warm-ups
+steady-state decrypt: median 0.1444 ms (IQR 0.1424-0.1487), 5000 reps after 200 warm-ups
+steady-state sha256: median 0.0249 ms (IQR 0.0248-0.0250), 5000 reps after 200 warm-ups
+pycryptodome 3.21.0 | python 3.10.11 | Intel64 Family 6 Model 154 Stepping 4, GenuineIntel

@@ -1,0 +1,4 @@
+images 1284, pHash groups with 2+ images 61
+sorted order: 36 groups cross partitions
+200 shuffled orders: min 21, median 30, max 39
+scikit-learn 1.6.0, numpy 2.2.6, pandas 2.2.3

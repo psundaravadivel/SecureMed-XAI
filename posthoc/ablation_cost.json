@@ -1,0 +1,65 @@
+[
+ {
+  "config": "A_convnext_only",
+  "params": 36923190,
+  "cpu_latency_ms": 225.75509999660426,
+  "round_min": 217.22165000392124,
+  "round_max": 262.7120000033756
+ },
+ {
+  "config": "B_swin_only",
+  "params": 35244624,
+  "cpu_latency_ms": 322.64725000277394,
+  "round_min": 290.9270000018296,
+  "round_max": 351.13690000071074
+ },
+ {
+  "config": "C_fft_only",
+  "params": 7589846,
+  "cpu_latency_ms": 48.991850002494175,
+  "round_min": 44.04074999911245,
+  "round_max": 53.215399995679036
+ },
+ {
+  "config": "D_convnext_fft",
+  "params": 37184570,
+  "cpu_latency_ms": 259.01909999811323,
+  "round_min": 252.60405000153696,
+  "round_max": 264.0802999958396
+ },
+ {
+  "config": "E_convnext_swin",
+  "params": 64839348,
+  "cpu_latency_ms": 537.7989999979036,
+  "round_min": 492.32539999866276,
+  "round_max": 552.0787999994354
+ },
+ {
+  "config": "F_swin_fft",
+  "params": 35506004,
+  "cpu_latency_ms": 363.1917999991856,
+  "round_min": 347.8658500025631,
+  "round_max": 389.2289499999606
+ },
+ {
+  "config": "G_all_concat",
+  "params": 65093552,
+  "cpu_latency_ms": 567.2408999962499,
+  "round_min": 551.1608000015258,
+  "round_max": 586.7400499992073
+ },
+ {
+  "config": "J_all_acaff_no_mask_head",
+  "params": 56589029,
+  "cpu_latency_ms": 541.8956499961496,
+  "round_min": 525.2011499978835,
+  "round_max": 556.2301000027219
+ },
+ {
+  "config": "H_full_secmedxai",
+  "params": 65099190,
+  "cpu_latency_ms": 571.2175000044226,
+  "round_min": 560.622749999311,
+  "round_max": 579.0290499971888
+ }
+]

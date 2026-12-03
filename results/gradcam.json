@@ -1,0 +1,32 @@
+{
+  "deletion": [
+    {
+      "fraction_removed": 0.05,
+      "drop_attribution_mean": 0.47848281264305115,
+      "drop_random_mean": 0.06802999973297119,
+      "wilcoxon_p_greater": 2.7678245218212043e-12,
+      "n": 193
+    },
+    {
+      "fraction_removed": 0.1,
+      "drop_attribution_mean": 0.5428779721260071,
+      "drop_random_mean": 0.07314909249544144,
+      "wilcoxon_p_greater": 1.89103241562514e-18,
+      "n": 193
+    },
+    {
+      "fraction_removed": 0.2,
+      "drop_attribution_mean": 0.58859783411026,
+      "drop_random_mean": 0.08173365145921707,
+      "wilcoxon_p_greater": 3.3702960835093825e-20,
+      "n": 193
+    }
+  ],
+  "tamper_localization": {
+    "n": 96,
+    "pointing_game_hit_rate": 0.9583333333333334,
+    "mean_energy_in_mask": 0.7643353216296115,
+    "mean_mask_area_fraction": 0.16075705184417519,
+    "share_energy_above_area": 0.9791666666666666
+  }
+}
